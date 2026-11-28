@@ -1,0 +1,20 @@
+.nav-file-title[data-file-status-dot]::before {
+  content: "";
+  display: inline-block;
+  inline-size: 7px;
+  block-size: 7px;
+  flex: 0 0 7px;
+  align-self: center;
+  vertical-align: middle;
+  margin-inline-end: 6px;
+  border-radius: 50%;
+  background-color: var(--file-status-dot-color);
+}
+
+.nav-file-title[data-file-status-dot="new"] {
+  --file-status-dot-color: var(--color-green, #35a85a);
+}
+
+.nav-file-title[data-file-status-dot="updated"] {
+  --file-status-dot-color: var(--color-yellow, #dca21b);
+}

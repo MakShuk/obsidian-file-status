@@ -1,0 +1,9 @@
+{
+  "id": "file-status-dots",
+  "name": "File Status Dots",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.7",
+  "description": "Marks new and modified files with colored dots in the file explorer until you open them again.",
+  "author": "Maks",
+  "isDesktopOnly": false
+}
